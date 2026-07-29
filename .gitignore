@@ -1,0 +1,54 @@
+# Terraform
+terraform.tfvars
+*.tfvars
+*.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+
+terraform.tfstate
+terraform.tfstate.*
+*.tfstate
+*.tfstate.*
+
+.terraform/
+
+crash.log
+crash.*.log
+
+
+# Secrets
+.env
+.env.*
+*.env
+
+*.pem
+*.key
+
+
+# Editors
+.vscode/
+.idea/
+
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Docker
+docker-compose.override.yml
+
+
+# Logs
+*.log
+
+
+# App dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+
+# Builds
+dist/
+build/
+coverage/

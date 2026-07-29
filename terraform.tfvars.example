@@ -1,0 +1,16 @@
+environment             = "dev"
+description_annotations = "Development environment namespace"
+database_password       = ""
+database_user           = ""
+database_name           = ""
+secret_key              = ""
+database_port           = 5432
+database_host           = ""
+allow_hosts             = ["localhost,127.0.0.1"]
+debug                   = false
+origin_client           = ["http://localhost:5173"]
+backend_url             = ""
+registry_server         = ""
+registry_user           = ""
+registry_password       = ""
+registry_email          = ""
